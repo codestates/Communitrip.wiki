@@ -5,15 +5,15 @@
 
 -----
 ### Board
-<img width="522" alt="image" src="https://user-images.githubusercontent.com/95965781/170199787-d35a1df1-64a6-4bc3-9ac8-c1a48c274472.png">
+![image](https://user-images.githubusercontent.com/95965781/170388043-64c40383-075a-4524-b4f7-4d9bfe983ca3.png)
 
 -----
-### Uploading
-<img width="291" alt="image" src="https://user-images.githubusercontent.com/95965781/170199993-7f3278e1-7c6b-4006-87e8-3ae926dd14a7.png">
+### Contents
+![image](https://user-images.githubusercontent.com/95965781/170388084-1f99bfea-dcce-4737-a424-665f88c0c737.png)
 
 -----
 ### Post
-<img width="323" alt="image" src="https://user-images.githubusercontent.com/95965781/170200258-d2188ee0-36ba-4efb-b647-622ea2674aa6.png">
+![image](https://user-images.githubusercontent.com/95965781/170388119-673bf8e2-695d-416e-86c4-13e7bd706b07.png)
 
 -----
 ### login
