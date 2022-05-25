@@ -1,1 +1,12 @@
-# Requirements
+# Bare minimum requirements
+* 
+
+***
+
+# Advanced
+* 
+
+***
+
+# Nightmare
+* 
