@@ -9,6 +9,7 @@
 <details><summary>게시글 댓글 </summary>
 
   * 생성
+  * 수정
   * 삭제
 </details>
 <details><summary>게시글 좋아요 </summary>
