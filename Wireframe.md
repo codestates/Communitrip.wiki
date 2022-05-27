@@ -1,6 +1,7 @@
 # Wireframe
 ----
 <details><summary>Home</summary>
+
 ![image](https://user-images.githubusercontent.com/95965781/170722350-34ab7b9a-d170-4475-b069-dae6ba14873a.png)
 </details>
 
