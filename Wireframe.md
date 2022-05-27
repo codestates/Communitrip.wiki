@@ -1,37 +1,47 @@
 # Wireframe
 ----
-<details><summary>Home</summary>
+### Home
 
 ![image](https://user-images.githubusercontent.com/95965781/170722350-34ab7b9a-d170-4475-b069-dae6ba14873a.png)
-</details>
+
+![image](https://user-images.githubusercontent.com/95965781/170722916-17993b39-cd92-4b60-add8-e7d40608734a.png)
 
 -----
 ### Board
-![image](https://user-images.githubusercontent.com/95965781/170388043-64c40383-075a-4524-b4f7-4d9bfe983ca3.png)
+
+![image](https://user-images.githubusercontent.com/95965781/170723398-ab329bef-049d-41cf-8096-839a041de840.png)
+
+![image](https://user-images.githubusercontent.com/95965781/170723467-ea7114c0-c141-466b-be64-51dc60141a20.png)
 
 -----
-### Contents
-![image](https://user-images.githubusercontent.com/95965781/170388084-1f99bfea-dcce-4737-a424-665f88c0c737.png)
+### Create_post
+![image](https://user-images.githubusercontent.com/95965781/170724725-dd953e53-98d1-4a03-8e37-6e9c728c98ec.png)
 
 -----
 ### Post
 ![image](https://user-images.githubusercontent.com/95965781/170388119-673bf8e2-695d-416e-86c4-13e7bd706b07.png)
 
+![image](https://user-images.githubusercontent.com/95965781/170724801-f9ec8419-139f-4f09-b421-79e4757772ab.png)
+
+![image](https://user-images.githubusercontent.com/95965781/170724876-ff39316e-b7ac-4ba2-a1d7-abfc1ed05f7f.png)
+
+![image](https://user-images.githubusercontent.com/95965781/170724937-041409f4-4064-4966-8cbc-36540766b20d.png)
+
 -----
 ### login
-<img width="192" alt="image" src="https://user-images.githubusercontent.com/95965781/170200380-615969d0-afba-4b33-87c9-12150f2e03bb.png">
+![image](https://user-images.githubusercontent.com/95965781/170725480-5ef7c184-ad7e-4f62-b314-f96c11852663.png)
 
 -----
 ### signup
-<img width="203" alt="image" src="https://user-images.githubusercontent.com/95965781/170200704-ffade4c9-6821-4c79-bd7c-bb36bdc71084.png">
+![image](https://user-images.githubusercontent.com/95965781/170725374-840b206e-eed1-458d-b854-26acaf506120.png)
 
 -----
 ### Mypage
-<img width="185" alt="image" src="https://user-images.githubusercontent.com/95965781/170200759-32111b09-1540-48d7-8fdd-0ec8b85b8984.png">
+![image](https://user-images.githubusercontent.com/95965781/170725559-9eb39926-d02d-4010-b7b9-e8f089024e80.png)
 
 -----
 ### 회원정보 수정 
-<img width="182" alt="image" src="https://user-images.githubusercontent.com/95965781/170200932-787398e7-8c91-474b-a9c1-2c09b3ef6b56.png">
+![image](https://user-images.githubusercontent.com/95965781/170725607-56e51119-eefd-405c-b395-98d505cd1406.png)
 
 
 
