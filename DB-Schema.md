@@ -1,3 +1,4 @@
 # DB Schema
-![스크린샷 2022-05-25 오전 11 04 31](https://user-images.githubusercontent.com/91826407/170163917-5c575086-9631-4cd5-8763-8d7716a056f4.png)
+
+![스크린샷 2022-05-27 오후 9 57 06](https://user-images.githubusercontent.com/91826407/170703613-84ed53ca-ef22-4622-8d13-9c8a75ffe178.png)
 
