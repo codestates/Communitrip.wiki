@@ -1,27 +1,27 @@
 # Bare minimum requirements
-* <details><summary>여행 정보 게시글 </summary>
+<details><summary> 여행 정보 게시글 </summary>
 
   * 생성
   * 삭제
   * 수정
   * 갱신
 </details>
-* <details><summary>게시글 댓글 </summary>
+<details><summary>게시글 댓글 </summary>
 
   * 생성
   * 삭제
 </details>
-* <details><summary>게시글 좋아요 </summary>
+<details><summary>게시글 좋아요 </summary>
 
   * 추가
   * 삭제
   * 좋아요한 게시물 모아보기
 </details>
-* <details><summary> 게시글 해시태그별 필터 </summary>
+<details><summary> 게시글 해시태그별 필터 </summary>
 
 * 게시글 검색 기능
 </details>
-* <details><summary> 로그인 기능 </summary>
+<details><summary> 로그인 기능 </summary>
 
   * 회원가입
   * 로그인, 소셜 로그인
