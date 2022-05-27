@@ -6,14 +6,18 @@
   * 수정
   * 갱신
 </details>
-* 게시글 댓글
+* <details><summary>게시글 댓글 </summary>
+
   * 생성
   * 삭제
-* 게시글 좋아요
+</details>
+* <details><summary>게시글 좋아요 </summary>
+
   * 추가
   * 삭제
   * 좋아요한 게시물 모아보기
-* 게시글 해시태그별 필터
+* <details><summary>게시글 해시태그별 필터 </summary>
+
 * 게시글 검색 기능
 * 로그인 기능
   * 회원가입
