@@ -1,7 +1,7 @@
 # Wireframe
 ----
-### Home
-<details><summary>home</summary><img width="428" alt="image" src="https://user-images.githubusercontent.com/95965781/170199693-6f519439-6062-4b67-a253-6ed8cf25074b.png">
+<details><summary>Home</summary>
+![image](https://user-images.githubusercontent.com/95965781/170722350-34ab7b9a-d170-4475-b069-dae6ba14873a.png)
 </details>
 
 -----
