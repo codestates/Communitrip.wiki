@@ -1,6 +1,6 @@
 # Bare minimum requirements
 * 여행 정보 게시글
-  * <edit><summary> 생성 </summary></edit>
+  * 생성
   * 삭제
   * 수정
   * 갱신
