@@ -16,15 +16,19 @@
   * 추가
   * 삭제
   * 좋아요한 게시물 모아보기
-* <details><summary>게시글 해시태그별 필터 </summary>
+</details>
+* <details><summary> 게시글 해시태그별 필터 </summary>
 
 * 게시글 검색 기능
-* 로그인 기능
+</details>
+* <details><summary> 로그인 기능 </summary>
+
   * 회원가입
   * 로그인, 소셜 로그인
   * 로그아웃
   * 회원정보 수정
   * 회원탈퇴
+</details>
 
 ***
 
