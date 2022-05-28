@@ -16,11 +16,11 @@
 
 -----
 ### Create_post
-![image](https://user-images.githubusercontent.com/95965781/170724725-dd953e53-98d1-4a03-8e37-6e9c728c98ec.png)
+![image](https://user-images.githubusercontent.com/95965781/170824429-cc91c143-eb59-4a68-8e9d-489eabef947d.png)
 
 -----
 ### Post
-![image](https://user-images.githubusercontent.com/95965781/170388119-673bf8e2-695d-416e-86c4-13e7bd706b07.png)
+![image](https://user-images.githubusercontent.com/95965781/170724725-dd953e53-98d1-4a03-8e37-6e9c728c98ec.png)
 
 ![image](https://user-images.githubusercontent.com/95965781/170724801-f9ec8419-139f-4f09-b421-79e4757772ab.png)
 
